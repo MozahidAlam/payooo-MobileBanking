@@ -63,3 +63,9 @@ document
     document.getElementById("add-money-parent").style.display = "none";
     document.getElementById("cash-out-parent").style.display = "block";
   });
+
+//   log out 
+document.getElementById('log-out-btn').addEventListener('click',function(){
+    window.location.href='/index.html'
+})
+
